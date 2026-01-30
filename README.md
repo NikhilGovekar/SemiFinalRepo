@@ -1,4 +1,4 @@
 # SemiFinalRepo
-Author - Nikhil Govekar
+Author - Nikhil Govekar - Trainer
 <br>
 My First Project
